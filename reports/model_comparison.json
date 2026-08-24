@@ -1,0 +1,26 @@
+{
+  "country": "all",
+  "metrics": {
+    "baseline_scaled_28d": {
+      "rmse": 28097.169256212263,
+      "mae": 23781.562600000503
+    },
+    "ridge": {
+      "rmse": 25199.14953139037,
+      "mae": 21000.587101288645
+    },
+    "random_forest": {
+      "rmse": 53143.34103889865,
+      "mae": 45564.09306222745
+    },
+    "gradient_boosting": {
+      "rmse": 42040.80331246449,
+      "mae": 36229.92746787499
+    }
+  },
+  "selected_model": "ridge",
+  "figures": [
+    "/Users/tushar/aavail-revenue-forecast/reports/figures/model_vs_baseline.png",
+    "/Users/tushar/aavail-revenue-forecast/reports/figures/model_vs_baseline_timeseries.png"
+  ]
+}

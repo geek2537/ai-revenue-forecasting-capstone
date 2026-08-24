@@ -1,0 +1,8 @@
+.git
+__pycache__
+*.pyc
+.pytest_cache
+reports/figures
+cs-train/ts-data
+cs-production/ts-data
+.DS_Store
